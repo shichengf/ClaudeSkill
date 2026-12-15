@@ -58,6 +58,8 @@ Give the overall pattern, a representative comparison or exception, then the imp
 
 A case study shows the relevant input, actual output, method response, and consequence. Keep selected cases distinct from population estimates. Failure analysis explains how an observed failure propagates rather than listing everything an agent could imagine.
 
-## CorVer transfer example
+## Worked transfer example: CorVer
+
+This example shows how the mapping is done for one past paper. It is an illustration, not guidance for other manuscripts.
 
 Existing evidence supports three linked ideas: corpus counts contain a useful but incomplete signal; assigning that signal locally contributes beyond an averaged response score; evaluated training configurations combine factual-QA gains with lower complete-run time. Main benchmarks establish performance, calibration examines the signal, A1/A2/A3 separate its contribution and assignment, and popularity analysis describes where gains appear. First/Min/RelCheck provides a bounded observation about more extensive checks in one setting. Scoring checks and author-key baseline configurations clarify interpretation in the appendix. This mapping introduces no new experiment requirement.

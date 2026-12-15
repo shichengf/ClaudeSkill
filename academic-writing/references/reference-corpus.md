@@ -1,8 +1,21 @@
 # Reference corpus and synthesis
 
-The author supplied four local PDFs in `ref/`. These notes record writing observations about those versions, not independent verification or endorsement of their scientific claims. Page numbers are PDF page numbers. Local filenames identify sources; the guides remain usable without the PDFs. Keep the PDFs out of version control.
+The author supplied local PDFs of six of their papers: four empirical papers and two theory-plus-method papers. These notes record writing observations about those versions, not independent verification or endorsement of their scientific claims. Page numbers are PDF page numbers. Local filenames identify sources, and the folder that holds them differs between projects (`ref/`, `reference/`); the guides remain usable without the PDFs. Keep the PDFs out of version control.
 
-## What each paper contributes
+## Two groups, two uses
+
+The four empirical papers below show how to build a paper around a discovery, and their section orders differ. The two theory-plus-method papers share one section order and one paragraph habit, described in [theory-method-papers.md](theory-method-papers.md). Pick the group that matches the paper being written; do not force an empirical paper into the theory layout or the reverse.
+
+## Theory-plus-method exemplars
+
+| Supplied source | Distinctive narrative | Useful places to inspect |
+| --- | --- | --- |
+| `2601.21135v2.pdf`, *TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning* | An assumption of prior work (discrete, fixed mechanisms) fails in real systems; identifiability results motivate a two-stage method | Abstract and introduction from p. 1; problem formulation and identifiability theory from p. 3; experimental setup and synthetic experiments from p. 6; ablation p. 8; appendix from p. 11 |
+| `2605.05524v2.pdf`, *MOSAIC: Module Discovery via Sparse Additive Identifiable Causal Learning for Scientific Time Series* | A complementary setting of prior work; identifiable targets are defined before the architecture | Introduction p. 1; related work and problem formulation p. 3; identifiability theory pp. 4-5; method p. 5; experiments pp. 6-9; conclusion and limitations p. 10; appendix from p. 14 |
+
+Shared habits of these two: the contribution paragraph is inline and numbered; the research question appears once in bold; every theorem is followed by a short reading and by named remarks that point to the experiments; method components are bold run-in paragraphs tied to the result they realise; each experiment subsection states what is evaluated, then the setup, then the results; limitations are counted. Every paragraph states its point in its first sentence.
+
+## Empirical exemplars: what each paper contributes
 
 | Supplied source | Distinctive narrative | Useful places to inspect |
 | --- | --- | --- |
@@ -15,7 +28,7 @@ The author supplied four local PDFs in `ref/`. These notes record writing observ
 
 The papers connect their concrete systems to large research topics: long-horizon planning, controllable world models, structured agents, and recursive self-improvement. Their titles and introductions make the intended significance visible. Learn this ambition alongside their explanatory clarity. Removing a supported hook in the name of caution loses an important part of the reference style.
 
-For CorVer, the connection is process supervision beyond math and code and the cost of repeated neural verification. Preserve this positioning while explaining exactly what corpus feedback replaces. Confidence should follow the demonstrated contribution; it need not await proof of a universal claim.
+Confidence should follow the demonstrated contribution; it need not await proof of a universal claim. Positioning decisions that belong to one paper are kept in [project-notes.md](project-notes.md).
 
 ## Shared habits
 
@@ -38,11 +51,3 @@ Planner Matters places motivating empirical analysis before its final RL method.
 Titles include a finding-led slogan, named frameworks, and a direct technical description. Abstracts differ in space devoted to diagnosis and components. Some sections use questions, others declarative headings. Contribution counts, lists, equations, and placement of related work vary. Choose according to the current idea and venue.
 
 The papers also contain dense passages, repeated qualifiers, strong causal language, long inventories, and occasional grammatical awkwardness. Do not reproduce these merely because the author likes the papers overall. The current preference is fluent discovery-led prose with limited defensive language. A reference's confident interpretation is not evidence for the current manuscript.
-
-## Applying the synthesis to CorVer
-
-The transferable structure is signal, assignment, and observed learning behavior. The closest prior methods provide the starting point: counts used at inference and sentence-level learning with neural verification. CorVer explores using the counts during training and assigning feedback locally.
-
-A coherent route is: factual QA needs affordable local feedback; entity co-occurrence provides an incomplete signal; the method maps counts to sentence and token feedback; task results establish utility; calibration and ablations clarify the signal and assignment; efficiency and subgroup results describe practical behavior; the appendix holds configurations, scoring checks, and bounded diagnostics.
-
-Keep First/Min/RelCheck within its tested setting. Keep single-run and metric scope where relevant. Do not turn the article into a theoretical guarantee that weak verification is always sufficient or import agent-specific causal claims. These are prose and organization exemplars, not factual-QA baselines or citations required in CorVer.

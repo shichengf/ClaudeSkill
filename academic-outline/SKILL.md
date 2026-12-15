@@ -56,7 +56,7 @@ Do NOT write the actual paper content. Only provide structural and logical guida
   - Flow: `we propose X -> X works by doing Y -> key design choices -> how it addresses the gap`
 - **Para 5 (3-4 sentences):** Results highlights and contributions.
   - Flow: `experimental setup in one line -> headline result -> secondary results`
-- **Contributions list (3-4 bullet points):** Each bullet is one sentence. Cover: (1) problem formulation or insight, (2) method, (3) empirical results, (4) optional: analysis/resource release.
+- **Contributions (3-4 items):** One sentence each, as bullets or as one inline numbered paragraph, whichever the author's earlier papers and the venue use. Cover: (1) problem formulation or insight, (2) method, (3) empirical results, (4) optional: analysis/resource release.
 
 ### 2. Related Work (~0.75-1 page, ~15-20 sentences)
 
@@ -123,6 +123,24 @@ This is the most structured section. Follow this organization:
 
 ------
 
+## Template: Theory-plus-Method Paper (8-9 pages)
+
+Use this for a paper that proves an identifiability or other formal result, builds a method on it, and tests both. The section order is fixed, and every section, subsection, and paragraph states its point first. The full guide is `academic-writing/references/theory-method-papers.md`.
+
+- **Abstract (~150-200 words):** `assumption of existing work and where it fails -> concrete instance -> "We formalize ..." -> theoretical results -> "We further propose NAME ..." -> headline numbers`
+- **1. Introduction (~1 page):** `field context and shared assumption -> "However" with concrete examples -> key insight and Figure 1 -> bold research question with two or three challenges -> "Our Approach." paragraph -> inline "Contributions." paragraph (Problem, Theory, Method, Experiments)`
+- **2. Related Work (~0.5 page):** three or four bold run-in paragraphs, each `line of work -> representative methods -> relevant limit -> how this work differs`
+- **3. Problem Formulation (~0.75 page):** `one overview sentence -> generative model with every symbol defined -> parameterisation and assumptions -> problem statement (training observations, inference-time input, twofold goal)`
+- **4. Theory (~1.25 pages):** `overview listing the results by theorem number -> one subsection per group of results -> each theorem followed by a short reading -> named remarks that point to the experiments`; proofs in the appendix
+- **5. Method (~1.5 pages):** `overview with the architecture figure and one sentence per stage -> one subsection per stage -> bold run-in component paragraphs tied to the result they realise`; algorithm and hyperparameters in the appendix
+- **6. Experiments (~2.5 pages):** `two-sentence overview -> Experimental Setup (metrics, datasets, baselines, protocol) -> one subsection per question, each "We evaluate whether ..." then Setup, Results, closing sentence -> ablation and sensitivity last`
+- **7. Conclusion (~0.3 page):** `problem -> what was shown and built -> headline number -> counted limitations with appendix pointers`
+- **Appendix:** theory and proofs, method details, experimental details, additional results, each opened by a paragraph that says what it contains
+
+Check the page budget before drafting: full-width figures and tables take space away from the text, and a theory section with four theorems rarely fits in one page.
+
+------
+
 ## Template: Workshop Paper (4 pages)
 
 Scale down the conference template:
@@ -185,7 +203,7 @@ After generating the base outline, tailor it:
 
 - If the user provides their specific contributions, map each contribution to where it appears in the outline
 - If the user mentions specific baselines or datasets, slot them into Section 5.1
-- If the paper is more theoretical (proofs, theorems), expand Section 3 (Preliminaries) and add a "Theoretical Analysis" section before experiments
+- If the paper is built on a formal result (identifiability, a bound, a guarantee), use the theory-plus-method template above, where the theory precedes the method. If a theorem only supports an otherwise empirical paper, keep the conference template and add a short "Theoretical Analysis" subsection before the experiments
 - If the paper is empirical-heavy, expand Section 5 and keep Section 4 concise
 - If the paper has no experiments (pure theory, position paper), replace Section 5 with "Theoretical Results" or "Discussion"
 

@@ -30,4 +30,4 @@ Fix endings with meaningful rewriting. Do not add padding, hard line breaks, glo
 
 ## Verify what changed
 
-Compile and check undefined references and overflow. View affected and adjacent pages changed by floats. Confirm caption meaning, numeric data, equations, and cited panels remain consistent. A clean log does not establish readable layout. A local cosmetic change does not require scientific experiments or a full independent audit.
+Compile and check undefined references and overflow when a TeX toolchain is available. Without one, run static checks on labels, references, citation keys, and environment nesting, guard wide tables against overflow in the source, and report that page count, float placement, and paragraph endings were not verified. View affected and adjacent pages changed by floats. Confirm caption meaning, numeric data, equations, and cited panels remain consistent. A clean log does not establish readable layout. A local cosmetic change does not require scientific experiments or a full independent audit.

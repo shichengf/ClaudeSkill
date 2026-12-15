@@ -42,6 +42,14 @@ Flag:
 4. hypotheses written as causal explanations;
 5. results that are correct but no longer central to the paper's framing.
 
+For a paper with formal results, also check each theorem against its proof and against the method:
+
+1. the main-text statement, the formal statement in the appendix, and the proof agree in assumptions, inputs, and scope, and a proof that covers a narrower case (for example scalar instead of vector) is reflected in the statement;
+2. an estimator or rule constructed for a proof lists everything it needs to know, including quantities that are unknown in practice;
+3. a proof labelled as a sketch or as main steps is not cited as a complete proof;
+4. the paper does not transfer a guarantee from the idealised procedure to the implemented one, and it says once which components the results cover;
+5. theorem, assumption, and remark numbers cited in text, figures, and captions match the compiled numbering.
+
 ### 3. Audit all reported data
 
 Trace each headline number to its source. Recompute simple totals, percentages, rankings, and differences when source data are available.
@@ -87,7 +95,7 @@ Check author order, affiliations, email addresses, venue metadata, anonymous-mod
 
 Inspect visuals at final PDF scale. Verify label size, alignment, whitespace, clipping, overlap, arrow consistency, color meaning, panel references, and caption accuracy. Compare every plotted value with the source table.
 
-Compile into the designated build directory. Inspect page breaks, isolated words on terminal lines, stranded headings, large blank regions, floats far from discussion, unexpected running headers, and content beyond the page limit.
+Compile into the designated build directory. If no TeX toolchain is available, run static checks on references, citation keys, and environment nesting, and list page count, float placement, and paragraph endings as not verified instead of passing them. Inspect page breaks, isolated words on terminal lines, stranded headings, large blank regions, floats far from discussion, unexpected running headers, and content beyond the page limit.
 
 ### 8. Audit submission claims
 

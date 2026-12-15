@@ -1,6 +1,16 @@
 # Prose and original transfer examples
 
-These examples are newly written. They illustrate habits found across the reference corpus and are not quotations to reuse indiscriminately.
+These examples are newly written. They illustrate habits found across the reference corpus and are not quotations to reuse indiscriminately. Several use one past paper, CorVer, as their running case; its method and claims are illustrations only.
+
+## Put the point of a paragraph first
+
+A reader who reads only first sentences should be able to follow the section.
+
+Details first: "The method reaches 71.2 on the first benchmark and 64.5 on the second. The baseline reaches 68.9 and 63.8. The gain is therefore larger on the first benchmark."
+
+Point first: "The gain is larger on the first benchmark. The method reaches 71.2 against 68.9 there, and 64.5 against 63.8 on the second."
+
+The same order applies to a method paragraph: say what the component does, then how it does it, then where its output goes. A closing sentence may give the exception or the consequence.
 
 ## Connect sentences through the thing being explained
 
